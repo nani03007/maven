@@ -4,3 +4,4 @@ yes | sudo apt install nginx
 sudo su
 cd /var/www/html
 echo "veera.com" > index.html
+hi i am veeranjaneyulu
